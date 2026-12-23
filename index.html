@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Siva Prasad Morla | Full Stack Developer &amp; AI Automation</title>
-<meta name="description" content="Full Stack Developer specializing in MERN stack, enterprise CRM applications, REST APIs, dashboards and AI automation. Available for freelance projects and software engineering opportunities.">
+<meta name="description" content="Explore Siva Prasad Morla's work in full-stack development, from CRM tools built with React and Node.js to an AI receptionist for Telugu speakers.">
 <style>
 @font-face{font-family:Unbounded;font-weight:500;src:url('/assets/unbounded-latin-500-normal.woff2') format('woff2');font-display:swap}
 @font-face{font-family:Unbounded;font-weight:800;src:url('/assets/unbounded-latin-800-normal.woff2') format('woff2');font-display:swap}
@@ -164,7 +164,7 @@ html{overflow-x:clip}
 }
 @media(min-width:901px){h1{font-size:min(3.95vw,9vh,3.2rem)}}
 @media(max-width:420px){.type{font-size:4.3vw}}
-#home .lede{text-shadow:0 0 3px var(--night),0 0 6px var(--night),0 0 12px var(--night)}
+#home .lede{color:#d6cdea;background:rgba(11,7,24,.62);box-shadow:0 0 24px 12px rgba(11,7,24,.62);text-shadow:0 0 3px var(--night),0 0 6px var(--night),0 0 12px var(--night)}
 </style>
 </head>
 <body>
@@ -177,11 +177,11 @@ html{overflow-x:clip}
 <section id="home" data-shape="0">
   <div class="side">
     <h1><span class="line"><span>Hi, I'm</span></span> <span class="line"><span class="grad">Siva Prasad Morla</span></span></h1>
-    <p class="role">Full Stack Developer | AI &amp; Automation</p>
-    <p class="kicker">Open to Full-Time Opportunities &amp; Freelance Projects</p>
-    <p class="type" aria-hidden="true">From idea to <b id="typed">working product</b><i></i></p>
-    <p class="lede">I build web applications, enterprise dashboards and AI-powered automation solutions that help businesses simplify operations and improve productivity.</p>
-    <p class="lede">With 1.5 years of professional experience in full-stack development, I specialize in turning business requirements into practical, maintainable software.</p>
+    <p class="role">Full-Stack Developer | AI &amp; Automation</p>
+    <p class="kicker">Available for full-time roles and freelance projects</p>
+    <p class="type" aria-hidden="true">I build <b id="typed">web applications</b><i></i></p>
+    <p class="lede">I use React and Node.js to build CRM tools that help teams manage customer accounts, service contracts and devices in one place.</p>
+    <p class="lede">Outside of work, I'm building VoiceDesk AI, a virtual receptionist designed to answer customer calls in Telugu.</p>
     <div class="cta">
       <a class="btn main" href="#lab">Explore My Work</a>
       <a class="btn" href="#contact">Hire Me</a>
@@ -422,7 +422,7 @@ const stack = ['React','Node.js','MongoDB','Express','OpenSearch','JavaScript'];
 $('mq').innerHTML = [...stack, ...stack, ...stack, ...stack].map(s => `<span>${s}</span>`).join('');
 
 /* typewriter */
-const words = ['working product','live dashboard','secure API','smarter CRM','learning platform'];
+const words = ['web applications','CRM tools','REST APIs','dashboards','AI voice assistants'];
 let w = 0, c = words[0].length, erasing = true;
 function type(){
   c += erasing ? -1 : 1;
